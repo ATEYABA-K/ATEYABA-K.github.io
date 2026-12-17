@@ -1,0 +1,34 @@
+Nombre de pays = COUNTROWS(Europe)
+
+R&D 2024 (% du PIB) = AVERAGE(Europe[RD24])
+
+IA 2024 (%) = AVERAGE(Europe[IA24])
+
+IA 2025 (%) = AVERAGE(Europe[IA25])
+
+Hausse en points = AVERAGE(Europe[Gain])
+
+Pays au-dessus de 50 % en 2026 = SUM(Europe[IA26Seuil])
+
+Part des pays au-dessus de 50 % = DIVIDE([Pays au-dessus de 50 % en 2026],[Nombre de pays])
+
+Corrélation = VAR mx = AVERAGE(Europe[RD24])
+VAR my = AVERAGE(Europe[IA25])
+VAR xy = SUMX(Europe, (Europe[RD24]-mx)*(Europe[IA25]-my))
+VAR xx = SUMX(Europe, (Europe[RD24]-mx)^2)
+VAR yy = SUMX(Europe, (Europe[IA25]-my)^2)
+RETURN DIVIDE(xy,SQRT(xx*yy))
+
+Pente brute = VAR mx = AVERAGE(Europe[RD24])
+VAR my = AVERAGE(Europe[IA25])
+RETURN DIVIDE(SUMX(Europe,(Europe[RD24]-mx)*(Europe[IA25]-my)),SUMX(Europe,(Europe[RD24]-mx)^2))
+
+Pente ajustée = VAR mx = AVERAGE(Europe[RD24])
+VAR my = AVERAGE(Europe[IA25])
+VAR mz = AVERAGE(Europe[IA24])
+VAR sxx = SUMX(Europe,(Europe[RD24]-mx)^2)
+VAR szz = SUMX(Europe,(Europe[IA24]-mz)^2)
+VAR sxz = SUMX(Europe,(Europe[RD24]-mx)*(Europe[IA24]-mz))
+VAR sxy = SUMX(Europe,(Europe[RD24]-mx)*(Europe[IA25]-my))
+VAR szy = SUMX(Europe,(Europe[IA24]-mz)*(Europe[IA25]-my))
+RETURN IF(COUNTROWS(Europe)>3,DIVIDE(sxy*szz-sxz*szy,sxx*szz-sxz*sxz))

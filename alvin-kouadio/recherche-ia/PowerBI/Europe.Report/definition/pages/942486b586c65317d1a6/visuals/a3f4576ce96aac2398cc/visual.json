@@ -1,0 +1,110 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "a3f4576ce96aac2398cc",
+  "position": {
+    "x": 671,
+    "y": 164,
+    "width": 595,
+    "height": 572,
+    "z": 2311,
+    "tabOrder": 2311
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Pays"
+                }
+              },
+              "queryRef": "Europe.Pays"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "R&D 2024 (% du PIB)"
+                }
+              },
+              "queryRef": "Europe.R&D 2024 (% du PIB)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "IA 2024 (%)"
+                }
+              },
+              "queryRef": "Europe.IA 2024 (%)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "IA 2025 (%)"
+                }
+              },
+              "queryRef": "Europe.IA 2025 (%)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Hausse en points"
+                }
+              },
+              "queryRef": "Europe.Hausse en points"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Détail des pays · moyenne simple en bas de tableau'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "f9b0cfdded7bb6a11d53",
+  "position": {
+    "x": 646,
+    "y": 10,
+    "width": 304,
+    "height": 137,
+    "z": 746,
+    "tabOrder": 746
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Pente brute"
+                }
+              },
+              "queryRef": "Europe.Pente brute"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pente brute · points'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

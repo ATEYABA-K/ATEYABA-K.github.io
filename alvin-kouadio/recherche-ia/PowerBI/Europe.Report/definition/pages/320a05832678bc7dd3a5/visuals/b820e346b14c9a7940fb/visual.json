@@ -1,0 +1,75 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "b820e346b14c9a7940fb",
+  "position": {
+    "x": 20,
+    "y": 16,
+    "width": 1240,
+    "height": 260,
+    "z": 180,
+    "tabOrder": 180
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Groupe"
+                }
+              },
+              "queryRef": "Europe.Groupe"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Part des pays au-dessus de 50 %"
+                }
+              },
+              "queryRef": "Europe.Part des pays au-dessus de 50 %"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Part des pays où plus de la moitié des entreprises utilisent l’IA en 2026'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

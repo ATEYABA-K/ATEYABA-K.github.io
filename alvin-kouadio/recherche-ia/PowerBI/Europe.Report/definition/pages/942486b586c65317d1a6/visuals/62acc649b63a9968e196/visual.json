@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "62acc649b63a9968e196",
+  "position": {
+    "x": 962,
+    "y": 10,
+    "width": 304,
+    "height": 137,
+    "z": 1062,
+    "tabOrder": 1062
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Pente ajustée"
+                }
+              },
+              "queryRef": "Europe.Pente ajustée"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pente à IA 2024 comparable'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

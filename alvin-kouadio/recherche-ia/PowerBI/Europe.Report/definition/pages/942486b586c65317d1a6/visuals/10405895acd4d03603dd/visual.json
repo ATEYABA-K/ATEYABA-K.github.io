@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "10405895acd4d03603dd",
+  "position": {
+    "x": 14,
+    "y": 164,
+    "width": 644,
+    "height": 572,
+    "z": 1654,
+    "tabOrder": 1654
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Pays"
+                }
+              },
+              "queryRef": "Europe.Pays"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "R&D 2024 (% du PIB)"
+                }
+              },
+              "queryRef": "Europe.R&D 2024 (% du PIB)"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "IA 2025 (%)"
+                }
+              },
+              "queryRef": "Europe.IA 2025 (%)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'R&D 2024 et adoption de l’IA en 2025'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "dbeae62cd5d74e6ab499",
+  "position": {
+    "x": 330,
+    "y": 10,
+    "width": 304,
+    "height": 137,
+    "z": 430,
+    "tabOrder": 430
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Corrélation"
+                }
+              },
+              "queryRef": "Europe.Corrélation"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Corrélation de Pearson'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "8a16be4f8de15fc932f9",
+  "position": {
+    "x": 20,
+    "y": 298,
+    "width": 1240,
+    "height": 440,
+    "z": 3000,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Groupe"
+                }
+              },
+              "queryRef": "Europe.Groupe"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Pays"
+                }
+              },
+              "queryRef": "Europe.Pays"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Pays au-dessus de 50 % en 2026"
+                }
+              },
+              "queryRef": "Europe.Pays au-dessus de 50 % en 2026"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'R&D 2025 et adoption 2026 · 1 si le seuil de 50 % est dépassé, 0 sinon'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

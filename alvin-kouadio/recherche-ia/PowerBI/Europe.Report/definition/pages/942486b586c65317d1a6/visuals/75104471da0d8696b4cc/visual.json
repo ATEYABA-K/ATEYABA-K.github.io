@@ -1,0 +1,58 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "75104471da0d8696b4cc",
+  "position": {
+    "x": 14,
+    "y": 10,
+    "width": 304,
+    "height": 137,
+    "z": 114,
+    "tabOrder": 114
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Europe"
+                    }
+                  },
+                  "Property": "Nombre de pays"
+                }
+              },
+              "queryRef": "Europe.Nombre de pays"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Pays de l’UE'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
